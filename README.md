@@ -18,7 +18,9 @@ de conceitos, desafios no estilo da defesa e um quiz.
 | 🎮 | **3 · Data Quest** | `sys.argv`, listas, tuplas, sets, dicionários, generators, comprehensions | [`Module3/`](Module3) | [abrir guia](https://claude.ai/artifact/JSpG1FE1VSFJHtSGm3besu) |
 | 📜 | **4 · Data Archivist** | arquivos: `open`, `with`, modos `r`/`w`/`a`, `stdin`, `stdout`, `stderr` | [`Module4/`](Module4) | [abrir guia](https://claude.ai/artifact/MBtaDNZDnLpjCU7bo93jQq) |
 | 🔌 | **5 · Code Nexus** | classes abstratas (`abc`), sobrescrita de métodos, polimorfismo, `Protocol` | [`Module5/`](Module5) | [abrir guia](https://claude.ai/artifact/Y5wVTbY1JYgvxJ2CUZ4c4a) |
+| 🧪 | **5bis · The Codex** *(novo)* | ambiente virtual, `pip` x Poetry, `.env`, pacotes, `__init__.py`, import absoluto e relativo, import circular | [`Module5bis/`](Module5bis) | [abrir guia](https://claude.ai/artifact/6rNEeqP5tiRSyNb2Ns5vKn) |
 | ⚗️ | **6 · The Codex** | `import`, pacotes, `__init__.py`, import absoluto e relativo, import circular | [`Module6/`](Module6) | [abrir guia](https://claude.ai/artifact/FddrBtz9LsPe8YzEMyd5Zi) |
+| 🤖 | **6bis · Code Nexus** *(novo)* | classes abstratas, polimorfismo, `Protocol`, fábrica abstrata, capacidades, padrão estratégia | [`Module6bis/`](Module6bis) | [abrir guia](https://claude.ai/artifact/KUH3F3jxX8VJ2UeStuj5ec) |
 | 🐉 | **7 · DataDeck** | padrões de projeto: Factory, Capabilities e Strategy com classes abstratas | [`Module7/`](Module7) | [abrir guia](https://claude.ai/artifact/B2FuyG5BCoacFJWFkoHKWw) |
 | 🧙 | **8 · FuncMage** | `lambda`, `map`/`filter`, funções de ordem superior, closures, `functools`, decorators | [`Module8/`](Module8) | [abrir guia](https://claude.ai/artifact/LWEvNFnJ8oEZiPqx6pem7Z) |
 | 💊 | **9 · The Matrix** | ambientes virtuais, `pip`, `requirements.txt`, `pyproject.toml`, `.env` | [`Module9/`](Module9) | [abrir guia](https://claude.ai/artifact/3ycRJzPotbfJ13r8hoRwDs) |
@@ -39,6 +41,11 @@ de conceitos, desafios no estilo da defesa e um quiz.
 ## Por onde começar
 
 Siga a ordem dos módulos, começando pelo **Módulo 0**: cada um usa o que veio antes.
+
+> **Os módulos "bis" são as versões novas do currículo.** O **5bis** junta o que antes estava nos
+> Módulos 6 e 9 (ambiente, dependências, `.env` e pacotes). O **6bis** junta o que antes estava nos
+> Módulos 5 e 7 (classes abstratas, Factory e Strategy). Se a sua grade já tem os bis, faça
+> 0 → 4, depois 5bis, 6bis e 8. Os módulos antigos continuam aqui pra consulta.
 
 1. Abra o guia do módulo e leia **Antes de começar**.
 2. Em cada exercício: leia a ideia, brinque com o brinquedo, abra **Explore o código** e rode passo a passo.
@@ -62,7 +69,10 @@ Siga a ordem dos módulos, começando pelo **Módulo 0**: cada um usa o que veio
 | padrão Factory, padrão Strategy, `isinstance` | [Módulo 7](https://claude.ai/artifact/B2FuyG5BCoacFJWFkoHKWw) |
 | `lambda`, `map`, `filter`, `sorted(key=...)`, closure, `nonlocal` | [Módulo 8](https://claude.ai/artifact/LWEvNFnJ8oEZiPqx6pem7Z) |
 | decorator (`@`), `functools` (`reduce`, `partial`, `lru_cache`, `wraps`) | [Módulo 8](https://claude.ai/artifact/LWEvNFnJ8oEZiPqx6pem7Z) |
-| ambiente virtual (`venv`), `pip`, `requirements.txt`, `.env` | [Módulo 9](https://claude.ai/artifact/3ycRJzPotbfJ13r8hoRwDs) |
+| ambiente virtual (`venv`), `pip`, `requirements.txt`, `.env` | [Módulo 9](https://claude.ai/artifact/3ycRJzPotbfJ13r8hoRwDs) · [Módulo 5bis](https://claude.ai/artifact/6rNEeqP5tiRSyNb2Ns5vKn) |
+| Poetry e `pyproject.toml`, `.env` com `python-dotenv`, `.gitignore` | [Módulo 5bis](https://claude.ai/artifact/6rNEeqP5tiRSyNb2Ns5vKn) |
+| pacote e `__init__.py`, import absoluto x relativo, por que o import circular explode | [Módulo 5bis](https://claude.ai/artifact/6rNEeqP5tiRSyNb2Ns5vKn) |
+| `Protocol` x `ABC`, fábrica abstrata, capacidade como classe separada, padrão Strategy | [Módulo 6bis](https://claude.ai/artifact/KUH3F3jxX8VJ2UeStuj5ec) |
 | bits (`&`, `\|`, `~`), busca em profundidade e em largura, empacotar com pip | [A-Maze-ing](https://claude.ai/artifact/7vJCb3BwDQHgbYepsUof3B) |
 | type hints, `mypy`, `flake8` | todos (seção **Antes de começar** de qualquer guia) |
 
@@ -91,6 +101,7 @@ O A-Maze-ing tem os próprios comandos (`make run`, `make test`, `make tester`):
 
 ```
 Module0/ … Module9/      os exercícios (ex0/, ex1/, … dentro de cada módulo)
+Module5bis/ Module6bis/  os módulos novos: a árvore do subject fica direto dentro da pasta
 A-Maze-ing/              o projeto do gerador de labirintos
 pdfs-and-materials/      os geradores de dados que os exercícios usam (os PDFs dos subjects não vão pro repositório)
 ```

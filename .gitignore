@@ -4,3 +4,4 @@ __pycache__/
 .env
 matrix_env/
 *.pdf
+lab_env/
