@@ -42,16 +42,44 @@ de conceitos, desafios no estilo da defesa e um quiz.
 
 Siga a ordem dos módulos, começando pelo **Módulo 0**: cada um usa o que veio antes.
 
-> **Os módulos "bis" são as versões novas do currículo.** O **5bis** junta o que antes estava nos
-> Módulos 6 e 9 (ambiente, dependências, `.env` e pacotes). O **6bis** junta o que antes estava nos
-> Módulos 5 e 7 (classes abstratas, Factory e Strategy). Se a sua grade já tem os bis, faça
-> 0 → 4, depois 5bis, 6bis e 8. Os módulos antigos continuam aqui pra consulta.
-
 1. Abra o guia do módulo e leia **Antes de começar**.
 2. Em cada exercício: leia a ideia, brinque com o brinquedo, abra **Explore o código** e rode passo a passo.
 3. Abra o código de verdade na pasta do módulo e rode você mesmo (veja abaixo).
 4. Faça os **desafios de defesa** numa cópia do arquivo.
 5. Termine com o **quiz**. Errou? A explicação da resposta diz onde revisar.
+
+## Os módulos "bis"
+
+Os bis não são um resumo dos módulos antigos. Cada um **junta dois módulos antigos num projeto
+só**, cortando os exercícios repetidos e mudando alguns detalhes.
+
+**5bis · The Codex = Módulo 9 (The Matrix) + Módulo 6 (The Codex)**
+
+- O ex0 e o ex1 são o Matrix reorganizado: o `construct.py` e o `loading.py` ficam juntos no ex0,
+  e o `oracle.py` com o `.env` é o ex1. Os textos mudaram para o tema de alquimia, mas as variáveis
+  ainda se chamam `MATRIX_MODE` e `ZION_ENDPOINT`, que sobraram do Matrix. O matplotlib e o
+  requests saíram.
+- O ex2 ao ex4 são o Codex antigo enxuto: ficou um script por ideia (`ft_alembic_0/1`,
+  `ft_distillation_0`, `ft_transmutation_0` e os dois `ft_kaboom`), e os outros sete scripts de
+  teste saíram.
+- O tema é o mesmo. A diferença é a ordem: primeiro o ambiente e as dependências, depois os pacotes.
+
+**6bis · Code Nexus = Módulo 5 (Code Nexus) + Módulo 7 (DataDeck)**
+
+- O ex0 ao ex2 são o Code Nexus antigo (`data_processor`, `data_stream`, `data_pipeline`). A ideia
+  é a mesma, mas o PDF novo mudou assinaturas, o "rank" do `output` e as estatísticas. Por isso
+  o código não é uma cópia do Módulo 5.
+- O ex3 e o ex4 são o DataDeck (fábricas, capacidades e estratégias), apertado em dois pacotes.
+  Saíram as famílias Aqua e Heal e a estratégia defensiva.
+- O próprio PDF diz que o 6bis pede o 5bis antes, porque usa pacotes e `__init__.py`.
+
+**Em que ordem fazer**
+
+Quem está na grade nova provavelmente faz **0 → 4, depois 5bis, 6bis e 8 (FuncMage)**, no lugar
+dos Módulos 5, 6, 7 e 9. Isso é dedução nossa: os PDFs não dizem. Os módulos antigos continuam
+aqui pra consulta. Pra estudar, os bis bastam, mas os guias antigos servem de reforço,
+principalmente o do [Módulo 7](https://claude.ai/artifact/B2FuyG5BCoacFJWFkoHKWw), que tem mais
+exemplos de fábricas e estratégias do que o 6bis.
 
 ## Dicionário: onde aprender cada coisa
 
