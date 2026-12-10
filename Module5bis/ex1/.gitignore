@@ -1,0 +1,11 @@
+# Real secrets live in .env: never commit it
+.env
+
+# Virtual environments
+lab_env/
+.venv/
+venv/
+
+# Python caches
+__pycache__/
+*.pyc
