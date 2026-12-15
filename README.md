@@ -42,7 +42,7 @@ de conceitos, desafios no estilo da defesa e um quiz.
 
 Siga a ordem dos módulos, começando pelo **Módulo 0**: cada um usa o que veio antes.
 
-1. Abra o guia do módulo e leia **Antes de começar**.
+1. Abra o guia do módulo e leia **Antes de começar** (nos guias 5bis e 6bis, leia **A proposta** e **O mapa**).
 2. Em cada exercício: leia a ideia, brinque com o brinquedo, abra **Explore o código** e rode passo a passo.
 3. Abra o código de verdade na pasta do módulo e rode você mesmo (veja abaixo).
 4. Faça os **desafios de defesa** numa cópia do arquivo.
@@ -102,7 +102,7 @@ exemplos de fábricas e estratégias do que o 6bis.
 | pacote e `__init__.py`, import absoluto x relativo, por que o import circular explode | [Módulo 5bis](https://claude.ai/artifact/6rNEeqP5tiRSyNb2Ns5vKn) |
 | `Protocol` x `ABC`, fábrica abstrata, capacidade como classe separada, padrão Strategy | [Módulo 6bis](https://claude.ai/artifact/KUH3F3jxX8VJ2UeStuj5ec) |
 | bits (`&`, `\|`, `~`), busca em profundidade e em largura, empacotar com pip | [A-Maze-ing](https://claude.ai/artifact/7vJCb3BwDQHgbYepsUof3B) |
-| type hints, `mypy`, `flake8` | todos (seção **Antes de começar** de qualquer guia) |
+| type hints, `mypy`, `flake8` | guias 0 a 9 (seção **Antes de começar**) · [Módulo 6bis](https://claude.ai/artifact/KUH3F3jxX8VJ2UeStuj5ec) (seções **Rodar** e **Conceitos**) |
 
 ## Regras que valem para todos os módulos
 
