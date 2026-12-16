@@ -23,7 +23,8 @@ de conceitos, desafios no estilo da defesa e um quiz.
 | 🤖 | **6bis · Code Nexus** *(novo)* | classes abstratas, polimorfismo, `Protocol`, fábrica abstrata, capacidades, padrão estratégia | [`Module6bis/`](Module6bis) | [abrir guia](https://claude.ai/artifact/KUH3F3jxX8VJ2UeStuj5ec) |
 | 🐉 | **7 · DataDeck** | padrões de projeto: Factory, Capabilities e Strategy com classes abstratas | [`Module7/`](Module7) | [abrir guia](https://claude.ai/artifact/B2FuyG5BCoacFJWFkoHKWw) |
 | 🧙 | **8 · FuncMage** | `lambda`, `map`/`filter`, funções de ordem superior, closures, `functools`, decorators | [`Module8/`](Module8) | [abrir guia](https://claude.ai/artifact/LWEvNFnJ8oEZiPqx6pem7Z) |
-| 💊 | **9 · The Matrix** | ambientes virtuais, `pip`, `requirements.txt`, `pyproject.toml`, `.env` | [`Module9/`](Module9) | [abrir guia](https://claude.ai/artifact/3ycRJzPotbfJ13r8hoRwDs) |
+| 🛰️ | **9 · Cosmic Data** *(novo)* | Pydantic 2: `BaseModel`, `Field`, conversão automática, `Enum`, `@model_validator`, modelos aninhados | [`Module9/`](Module9) | [abrir guia](https://claude.ai/artifact/4N59ogsM9Yvk9p5g1zaW6R) |
+| 💊 | **9 antigo · The Matrix** | ambientes virtuais, `pip`, `requirements.txt`, `pyproject.toml`, `.env` | [`Module9_TheMatrix/`](Module9_TheMatrix) | [abrir guia](https://claude.ai/artifact/3ycRJzPotbfJ13r8hoRwDs) |
 | 🌀 | **Projeto A-Maze-ing** | tudo junto: gerador de labirintos, bits, DFS, BFS, pacote pip, menu no terminal | [`A-Maze-ing/`](A-Maze-ing) | [abrir guia](https://claude.ai/artifact/7vJCb3BwDQHgbYepsUof3B) |
 
 ### O que tem em cada guia
@@ -42,7 +43,7 @@ de conceitos, desafios no estilo da defesa e um quiz.
 
 Siga a ordem dos módulos, começando pelo **Módulo 0**: cada um usa o que veio antes.
 
-1. Abra o guia do módulo e leia **Antes de começar** (nos guias 5bis e 6bis, leia **A proposta** e **O mapa**).
+1. Abra o guia do módulo e leia **Antes de começar** (nos guias 5bis, 6bis e 9 novo, leia **A proposta** e **O mapa**).
 2. Em cada exercício: leia a ideia, brinque com o brinquedo, abra **Explore o código** e rode passo a passo.
 3. Abra o código de verdade na pasta do módulo e rode você mesmo (veja abaixo).
 4. Faça os **desafios de defesa** numa cópia do arquivo.
@@ -53,7 +54,7 @@ Siga a ordem dos módulos, começando pelo **Módulo 0**: cada um usa o que veio
 Os bis não são um resumo dos módulos antigos. Cada um **junta dois módulos antigos num projeto
 só**, cortando os exercícios repetidos e mudando alguns detalhes.
 
-**5bis · The Codex = Módulo 9 (The Matrix) + Módulo 6 (The Codex)**
+**5bis · The Codex = Módulo 9 antigo (The Matrix) + Módulo 6 (The Codex)**
 
 - O ex0 e o ex1 são o Matrix reorganizado: o `construct.py` e o `loading.py` ficam juntos no ex0,
   e o `oracle.py` com o `.env` é o ex1. Os textos mudaram para o tema de alquimia, mas as variáveis
@@ -75,11 +76,25 @@ só**, cortando os exercícios repetidos e mudando alguns detalhes.
 
 **Em que ordem fazer**
 
-Quem está na grade nova provavelmente faz **0 → 4, depois 5bis, 6bis e 8 (FuncMage)**, no lugar
-dos Módulos 5, 6, 7 e 9. Isso é dedução nossa: os PDFs não dizem. Os módulos antigos continuam
+Quem está na grade nova provavelmente faz **0 → 4, depois 5bis, 6bis, 8 (FuncMage) e 9 (Cosmic
+Data)**, no lugar dos Módulos 5, 6, 7 e do 9 antigo. Isso é dedução nossa: os PDFs não dizem. Os módulos antigos continuam
 aqui pra consulta. Pra estudar, os bis bastam, mas os guias antigos servem de reforço,
 principalmente o do [Módulo 7](https://claude.ai/artifact/B2FuyG5BCoacFJWFkoHKWw), que tem mais
 exemplos de fábricas e estratégias do que o 6bis.
+
+## O Módulo 9 novo
+
+O **Cosmic Data** tomou o lugar do **The Matrix** como Módulo 9. São projetos sem relação: o novo
+ensina a conferir dados com o **Pydantic**, e o antigo ensinava ambiente virtual e `.env`, conteúdo
+que agora está no 5bis. O código antigo foi guardado em [`Module9_TheMatrix/`](Module9_TheMatrix).
+
+O Pydantic não vem com o Python, e o PDF exige um ambiente virtual:
+
+```bash
+python3 -m venv lab_env && source lab_env/bin/activate
+pip install pydantic
+python3 Module9/ex0/space_station.py
+```
 
 ## Dicionário: onde aprender cada coisa
 
@@ -97,12 +112,13 @@ exemplos de fábricas e estratégias do que o 6bis.
 | padrão Factory, padrão Strategy, `isinstance` | [Módulo 7](https://claude.ai/artifact/B2FuyG5BCoacFJWFkoHKWw) |
 | `lambda`, `map`, `filter`, `sorted(key=...)`, closure, `nonlocal` | [Módulo 8](https://claude.ai/artifact/LWEvNFnJ8oEZiPqx6pem7Z) |
 | decorator (`@`), `functools` (`reduce`, `partial`, `lru_cache`, `wraps`) | [Módulo 8](https://claude.ai/artifact/LWEvNFnJ8oEZiPqx6pem7Z) |
-| ambiente virtual (`venv`), `pip`, `requirements.txt`, `.env` | [Módulo 9](https://claude.ai/artifact/3ycRJzPotbfJ13r8hoRwDs) · [Módulo 5bis](https://claude.ai/artifact/6rNEeqP5tiRSyNb2Ns5vKn) |
+| ambiente virtual (`venv`), `pip`, `requirements.txt`, `.env` | [Módulo 9 antigo](https://claude.ai/artifact/3ycRJzPotbfJ13r8hoRwDs) · [Módulo 5bis](https://claude.ai/artifact/6rNEeqP5tiRSyNb2Ns5vKn) |
 | Poetry e `pyproject.toml`, `.env` com `python-dotenv`, `.gitignore` | [Módulo 5bis](https://claude.ai/artifact/6rNEeqP5tiRSyNb2Ns5vKn) |
 | pacote e `__init__.py`, import absoluto x relativo, por que o import circular explode | [Módulo 5bis](https://claude.ai/artifact/6rNEeqP5tiRSyNb2Ns5vKn) |
 | `Protocol` x `ABC`, fábrica abstrata, capacidade como classe separada, padrão Strategy | [Módulo 6bis](https://claude.ai/artifact/KUH3F3jxX8VJ2UeStuj5ec) |
+| conferir dados com Pydantic (`BaseModel`, `Field`, `@model_validator`), `Enum`, `datetime` | [Módulo 9](https://claude.ai/artifact/4N59ogsM9Yvk9p5g1zaW6R) |
 | bits (`&`, `\|`, `~`), busca em profundidade e em largura, empacotar com pip | [A-Maze-ing](https://claude.ai/artifact/7vJCb3BwDQHgbYepsUof3B) |
-| type hints, `mypy`, `flake8` | guias 0 a 9 (seção **Antes de começar**) · [Módulo 6bis](https://claude.ai/artifact/KUH3F3jxX8VJ2UeStuj5ec) (seções **Rodar** e **Conceitos**) |
+| type hints, `mypy`, `flake8` | guias 0 a 8 e 9 antigo (seção **Antes de começar**) · [Módulo 6bis](https://claude.ai/artifact/KUH3F3jxX8VJ2UeStuj5ec) (seções **Rodar** e **Conceitos**) |
 
 ## Regras que valem para todos os módulos
 
@@ -129,6 +145,7 @@ O A-Maze-ing tem os próprios comandos (`make run`, `make test`, `make tester`):
 
 ```
 Module0/ … Module9/      os exercícios (ex0/, ex1/, … dentro de cada módulo)
+Module9_TheMatrix/       o Módulo 9 antigo, guardado pra consulta
 Module5bis/ Module6bis/  os módulos novos: a árvore do subject fica direto dentro da pasta
 A-Maze-ing/              o projeto do gerador de labirintos
 pdfs-and-materials/      os geradores de dados que os exercícios usam (os PDFs dos subjects não vão pro repositório)
