@@ -26,6 +26,7 @@ de conceitos, desafios no estilo da defesa e um quiz.
 | 🛰️ | **9 · Cosmic Data** *(novo)* | Pydantic 2: `BaseModel`, `Field`, conversão automática, `Enum`, `@model_validator`, modelos aninhados | [`Module9/`](Module9) | [abrir guia](https://claude.ai/artifact/4N59ogsM9Yvk9p5g1zaW6R) |
 | 💊 | **9 antigo · The Matrix** | ambientes virtuais, `pip`, `requirements.txt`, `pyproject.toml`, `.env` | [`Module9_TheMatrix/`](Module9_TheMatrix) | [abrir guia](https://claude.ai/artifact/3ycRJzPotbfJ13r8hoRwDs) |
 | 🌀 | **Projeto A-Maze-ing** | tudo junto: gerador de labirintos, bits, DFS, BFS, pacote pip, menu no terminal | [`A-Maze-ing/`](A-Maze-ing) | [abrir guia](https://claude.ai/artifact/7vJCb3BwDQHgbYepsUof3B) |
+| 🔐 | **Projeto Born2beRoot** *(não é Python)* | servidor Debian numa máquina virtual: disco cifrado, SSH, firewall, senhas, `sudo`, script de monitoramento | sem código aqui ([veja abaixo](#born2beroot)) | [abrir guia](https://claude.ai/artifact/VzR5ArDgsiTSNTmDZobnus) |
 
 ### O que tem em cada guia
 
@@ -95,6 +96,22 @@ python3 -m venv lab_env && source lab_env/bin/activate
 pip install pydantic
 python3 Module9/ex0/space_station.py
 ```
+
+## Born2beRoot
+
+O último projeto da Milestone não é de Python: é montar um servidor Debian dentro de uma máquina
+virtual, com regras de segurança. Não tem pasta neste repositório, porque o que se entrega é só um
+`signature.txt` com a assinatura do disco da sua máquina, e essa máquina só você pode criar.
+
+O [guia](https://claude.ai/artifact/VzR5ArDgsiTSNTmDZobnus) explica **o motivo** de cada etapa antes
+dos comandos: qual problema ela resolve, o que acontece sem ela e como provar na defesa que está
+funcionando. Ele tem os comandos da parte obrigatória, um `monitoring.sh` de exemplo, treino do que
+o avaliador pede ao vivo, conceitos e quiz.
+
+- Os comandos foram testados num **Debian 13** com disco cifrado. As telas do VirtualBox e o ciclo
+  de snapshots não foram testados: treine numa cópia da máquina antes da defesa.
+- No Debian 13, o `wall` não chega a quem entrou por SSH. O script do guia resolve isso.
+- O bônus muda a divisão do disco. Decida se vai fazer antes de instalar.
 
 ## Dicionário: onde aprender cada coisa
 
